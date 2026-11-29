@@ -7,3 +7,6 @@
 [submodule "javascript-nanorc"]
 	path = javascript-nanorc
 	url = https://github.com/nousantx/javascript-nanorc.git
+[submodule ".opt/kde-alt-f4-desktop"]
+	path = .opt/kde-alt-f4-desktop
+	url = https://github.com/micha4w/kde-alt-f4-desktop

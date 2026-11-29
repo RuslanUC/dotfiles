@@ -2,6 +2,7 @@
 
 export ANDROID_EMULATOR_WAIT_TIME_BEFORE_KILL=30
 export ANDROID_HOME=/mnt/B0A0B30BA0B2D6D6/sdk/android-linux
+export ANDROID_SDK_ROOT="$ANDROID_HOME"
 
 export PATH=$PATH:$ANDROID_HOME/emulator
 export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin
